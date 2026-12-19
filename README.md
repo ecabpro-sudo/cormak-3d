@@ -6,6 +6,8 @@ Cormak is a multifunctional AI platform for entrepreneurs testing a business ide
 
 [Homepage](https://cormak.app/) · [Studio](https://app.cormak.app/3d) · [Registration](https://app.cormak.app/?lang=en) · [Documentation](https://cormak.app/api/docs) · [API keys](https://app.cormak.app/api) · [Source](https://github.com/ecabpro-sudo/cormak-3d)
 
+[Plan a base model and color variants with a Python example](https://cormak-group.gitlab.io/3d/) in the Cormak API field guide.
+
 ## How do I get an API key?
 
 1. [Register with Cormak](https://app.cormak.app/?lang=en) using Sign up and verify your email. Developer API access requires Pro, Business or Elite.
