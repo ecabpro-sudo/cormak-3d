@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cormak-3d"
+version = "0.1.0"
+description = "Official Cormak Python SDK for generating textured GLB models from text and photos"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Cormak"}]
+keywords = ["cormak", "ai", "image-to-3d", "glb"]
+
+[tool.setuptools]
+packages = ["cormak_3d"]
+
+[project.urls]
+"Homepage" = "https://cormak.app/"
+"Studio" = "https://app.cormak.app/3d"
+"Registration" = "https://app.cormak.app/?lang=en"
+"Documentation" = "https://cormak.app/api/docs"
+"API keys" = "https://app.cormak.app/api"
+"Source" = "https://github.com/ecabpro-sudo/cormak-3d"
